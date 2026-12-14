@@ -1,62 +1,57 @@
-# Thesis supplementary files — numbered arrangement guide
+# Thesis supplementary files — numbering and release notes
 
-Prepared for `Andam_Kofi_P__aeruginosa_revised_HA (1).docx`.
-
-This ZIP contains six supplementary tables, two supplementary figures in PNG/SVG formats, nine supporting datafiles, and a broad-panel tree included separately for reference only. Existing file contents and filenames are preserved. Table S1 is newly exported from the latest thesis appendix; it is not a reanalysis.
-
-The table, figure and datafile numbering sequences are independent. Only Datafile S8 already had an explicit supplementary number; the other datafile assignments below are proposals and have not been inserted into their filenames or the thesis.
+This guide describes the supplementary items linked from the revised MPhil thesis and their locations in this repository. Table, figure and datafile numbering are independent sequences.
 
 ## 1. Supplementary tables
 
-| Number | Content | File in `tables/` |
+| Number | Content | Public location / status |
 |---|---|---|
-| S1 | Software, versions and databases; exported from the latest thesis appendix | `supplementary_table_1_software_databases.csv` |
-| S2 | Public comparator and reference-genome metadata | `supplementary_table_2_comparator_genomes.csv` |
-| S3 | All 43 differential virulence/biofilm validation calls | `supplementary_table_3_vf_biofilm_tblastn_validation.csv` |
-| S4 | Original patient/isolate metadata, identification and reported AST records | `supplementary_table_4_ast_patient_metadata.csv` |
-| S5 | DNA extraction and NanoDrop quality-control records | `supplementary_table_5_dna_extraction_qc.csv` |
-| S6 | KMA/ResFinder read-level template records, including subthreshold matches | `supplementary_table_6_kma_readlevel_resfinder.csv` |
+| S1 | Software, versions and databases | `Supplementary_Materials/tables/supplementary_table_1_software_databases.csv` |
+| S2 | Public comparator and reference-genome metadata | `Supplementary_Materials/tables/supplementary_table_2_comparator_genomes.csv` |
+| S3 | Virulence/biofilm sequence-level validation calls | `Supplementary_Materials/tables/supplementary_table_3_vf_biofilm_tblastn_validation.csv` |
+| S4 | De-identified isolate-level clinical and laboratory metadata | Thesis appendix only; not in this public repository |
+| S5 | DNA extraction and NanoDrop quality-control records | `Supplementary_Materials/tables/supplementary_table_5_dna_extraction_qc.csv` |
+| S6 | KMA/ResFinder read-level template screening records, including subthreshold matches | `Supplementary_Materials/tables/supplementary_table_6_kma_readlevel_resfinder.csv` |
+| S7 | Pangenome clustering-threshold sensitivity analysis | Embedded in the thesis appendix; not a separate public CSV |
 
-**Sensitive material:** Table S4 is the original thesis clinical/patient table. It is not the minimal-metadata table created for the separate journal manuscript. Review de-identification, consent and release permissions before public sharing. Inclusion here does not validate the recorded clinical interpretations.
+**Privacy and release restriction:** The original Table S4 contains patient-linked clinical and laboratory information. It is intentionally excluded from the public repository. The thesis examination copy uses a reduced, de-identified summary, but the small sample and isolate-level linkage may still permit re-identification. Do not publish or redistribute the thesis appendix table outside approved channels without confirmation from the study ethics/data-governance authority and the applicable consent terms.
+
+The public DNA-QC table has had extraction/sample identifiers removed. Its values and outcomes are otherwise retained.
 
 ## 2. Supplementary figures
 
 Both PNG and editable SVG versions are included.
 
-| Existing number | Content | Filename stem in `figures/` |
+| Number | Content | Location |
 |---|---|---|
-| S1 | ST179 recombination-filtered core-genome phylogeny | `figure_S1_filtered_phylogeny_ST179` |
-| S2 | ST1816 recombination-filtered core-genome phylogeny; exploratory | `figure_S2_filtered_phylogeny_ST1816` |
+| Figure S1 | ST179 recombination-filtered core-genome phylogeny | `Supplementary_Materials/figures/figure_S1_filtered_phylogeny_ST179.png` and `.svg` |
+| Figure S2 | ST1816 recombination-filtered core-genome phylogeny (exploratory) | `Supplementary_Materials/figures/figure_S2_filtered_phylogeny_ST1816.png` and `.svg` |
 
-### Reference-only broad-panel tree
+### Broad-panel Figure 4.10 — provenance remains to be confirmed
 
-`figures/reference_only/figure_4_10_core_phylogeny.png` and `.svg` are included to help resolve the numbering discrepancy. They retain their main-text Figure 4.10 filename and are **not assigned a new supplementary number**.
+The thesis main-text Figure 4.10 caption and the supplementary package documentation disagree about whether the broad-panel core-genome tree is filtered or unfiltered. The broad-panel tree is therefore not assigned a supplementary number and is not included in the public release pending confirmation of the generating alignment and IQ-TREE input. The thesis caption has not been silently changed.
 
-The thesis cites Supplementary Figures S3–S5 for broad/ST179/ST1816 filtered trees, but the existing supplementary files use S1–S2 for the two lineage-specific trees. The existing file package identifies the broad tree as filtered, while the latest thesis caption describes Figure 4.10 as unfiltered. Resolve that caption/provenance discrepancy before deciding whether to cite the broad tree as a main figure or an additional supplementary figure. Do not relabel these files silently.
+## 3. Supplementary datafiles
 
-## 3. Supporting datafiles
+| Number | Content | Public location |
+|---|---|---|
+| S1 | AMR gene/allele detection matrix (46 genomes) | `Supplementary_Materials/datafiles/datafile_amr_gene_matrix_46.csv` |
+| S2 | Virulence-factor detection matrix (46 genomes) | `Supplementary_Materials/datafiles/datafile_vf_gene_matrix_46.csv` |
+| S3 | Biofilm-associated gene detection matrix (46 genomes) | `Supplementary_Materials/datafiles/datafile_biofilm_gene_matrix_46.csv` |
+| S4 | Pairwise ANI matrix (46 genomes) | `Supplementary_Materials/datafiles/datafile_ani_matrix_46.csv` |
+| S5 | LF01–LF04 strict SNP list (52 substitutions) | `Supplementary_Materials/datafiles/datafile_lf01_lf04_snps_52.csv` |
+| S6 | LF01–LF04 differential recombinant-block details | `Supplementary_Materials/datafiles/datafile_lf01_lf04_recombination_blocks.csv` |
+| S7 | Read-depth verification of candidate indels | `Supplementary_Materials/datafiles/datafile_lf01_lf04_indel_read_depth_verification.csv` |
+| S8 | Complete list of operational lineage-associated clusters (250 clusters) | `Supplementary_Materials/datafiles/datafile_S8_lineage_defining_genes.csv` |
+| S9 | Reconciliation of broad and lineage-restricted recombination runs | `Supplementary_Materials/datafiles/datafile_recombination_run_reconciliation.csv` |
 
-| Arrangement number | Status | Content | File in `datafiles/` |
-|---|---|---|---|
-| S1 | Proposed | AMR gene/allele detection matrix, 46 genomes | `datafile_amr_gene_matrix_46.csv` |
-| S2 | Proposed | Virulence-factor detection matrix, 46 genomes | `datafile_vf_gene_matrix_46.csv` |
-| S3 | Proposed | Biofilm-associated gene detection matrix, 46 genomes | `datafile_biofilm_gene_matrix_46.csv` |
-| S4 | Proposed | Pairwise ANI matrix, 46 genomes | `datafile_ani_matrix_46.csv` |
-| S5 | Proposed | LF01–LF04 strict SNP list: 52 substitutions | `datafile_lf01_lf04_snps_52.csv` |
-| S6 | Proposed | LF01–LF04 differential recombinant-block details | `datafile_lf01_lf04_recombination_blocks.csv` |
-| S7 | Proposed | Read-depth verification of candidate indels | `datafile_lf01_lf04_indel_read_depth_verification.csv` |
-| S8 | Existing | Complete lineage-associated cluster list: 250 clusters | `datafile_S8_lineage_defining_genes.csv` |
-| S9 | Proposed | Recombination-run reconciliation | `datafile_recombination_run_reconciliation.csv` |
+Binary gene-matrix values are threshold-dependent detections, not measured expression, biological function or clinical susceptibility. Read-verification records describe candidate indels rejected after read-based assessment; they are not confirmed deletions. Recombination outputs can repeat broad/ST179 runs and include TOTAL rows; do not sum these as independent blocks.
 
-Binary gene-matrix values are threshold-dependent detections, not measured expression, function or clinical susceptibility. Read-verification records describe rejected candidate indels, not confirmed deletions. Recombinant-block tables can contain repeated broad/ST179 runs and TOTAL rows; do not sum these as independent blocks.
+## 4. Interpretation and reproducibility limits
 
-## 4. Thesis citation corrections still needed
+- The public repository contains selected supplementary materials and analysis outputs, not a complete reproducibility package.
+- Raw FASTQ reads, assembled genome FASTA files, executable analysis scripts and complete software parameter files were not present in the supplied release archive. Their absence must not be filled by inferred or reconstructed parameters.
+- The ST1816 filtered tree is exploratory because its lineage panel contains six genomes.
+- Comparator metadata and supplementary table numbering are distinct from the thesis's embedded panel-composition table.
+- Patient-level metadata remains outside the public release pending review of ethics, consent and data-sharing permissions.
 
-1. Use Supplementary Table S2 for comparator metadata, and S3 for the full virulence/biofilm validation evidence. Table 2 is currently cited for both topics.
-2. Replace the unresolved AST/patient-metadata table placeholder with Supplementary Table S4.
-3. Correct the validation note from BLASTp to tBLASTN where it refers to the virulence/biofilm reassessment.
-4. Add explicit Table S5/S6 references to the corresponding DNA-QC and read-level screening descriptions.
-5. Resolve the figure discrepancy described above instead of assuming S3–S5 and S1–S2 refer to interchangeable numbering schemes.
-6. If the proposed datafile scheme is adopted, cite indel verification as Supplementary Datafile S7 and preserve lineage clusters as Supplementary Datafile S8.
-
-The archive is an arrangement package, not a new scientific validation or a public-release clearance. No thesis, source table or existing figure was modified. The earlier journal-manuscript package is separate.
