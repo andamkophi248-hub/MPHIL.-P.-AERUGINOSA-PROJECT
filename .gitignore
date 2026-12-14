@@ -1,0 +1,21 @@
+# Temporary and local files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+env/
+.Rhistory
+.RData
+
+# Large raw sequencing files: use an appropriate archive or Git LFS if needed
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz

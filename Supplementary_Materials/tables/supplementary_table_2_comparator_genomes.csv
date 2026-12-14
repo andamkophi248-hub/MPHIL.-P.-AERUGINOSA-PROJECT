@@ -1,0 +1,44 @@
+panel_id,sequence_type,O_serotype,assembly_accession,biosample_accession,country,isolation_source,collection_year,genome_length_bp,gc_content_pct,contigs,panel_category,inclusion_rationale
+REF-LESB58,ST146,,GCF_000026645.1,,United Kingdom,"clinical (CF, Liverpool Epidemic Strain)",1988.0,6601757.0,66.3,1.0,V_Reference,Canonical P. aeruginosa reference lineage / outgroup context
+PA-v2-0001,ST179,,GCA_030345835.1,,Spain,wound,2022.0,7676937.0,65.55,13.0,I_ST179,ST179 co-isolate context; wound/Spain
+PA-v2-0002,ST179,,GCA_030345855.1,,Spain,wound,2022.0,7665280.0,65.52,9.0,I_ST179,ST179 co-isolate context; wound/Spain
+V1-001,ST179,,GCA_000795365.1,SAMN03105528,USA,itra-abdominal tract infection,2005.0,7354112.0,65.59,126.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-002,ST179,,GCA_000796725.1,SAMN03105492,Venezuela,itra-abdominal tract infection,2012.0,7119339.0,65.79,129.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-003,ST179,,GCA_000797345.1,SAMN03105488,Venezuela,itra-abdominal tract infection,2012.0,7121620.0,65.79,177.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-004,ST179,,GCA_000796865.1,SAMN03105393,USA,cystic fibrosis isolate,2005.0,6594453.0,65.98,114.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-005,ST179,,GCA_020639875.1,SAMN22048404,,blood,2018.0,6918616.0,66.07742,84.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-006,ST179,,GCA_020640575.1,SAMN22048405,,blood,2018.0,6896693.0,65.996284,90.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-007,ST179,,GCF_001414155.1,SAMN04129507,Canada,sputum,2012.0,6662911.0,66.16,22.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-008,ST179,,GCA_028435665.1,SAMN18869652,Spain,sputum,2012.0,7263607.0,65.73384,180.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-009,ST179,,GCA_031823755.1,SAMN37404412,Bulgaria,urine,2018.0,7080596.0,65.8809,125.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-010,ST179,,GCA_037001785.1,SAMN39457661,Chile,blood,,7093327.0,65.94366,229.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-011,ST179,,GCA_040120965.1,SAMN41673785,USA,sputum,2024.0,7253827.0,65.70824,164.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-012,ST179,,GCA_002135885.1,SAMN06761147,Italy,Respiratory Sample,2013.0,6993511.0,65.94,135.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-013,ST179,,GCA_003834035.1,SAMN07424238,United Kingdom,shin wound,,6858332.0,66.09915,50.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-014,ST179,,GCA_003834445.1,SAMN07424192,USA,cystic fibrosis patient,,6972917.0,65.99244,40.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-015,ST179,,GCA_003835085.1,SAMN07424146,United Kingdom,sputum of child cystic fibrosis patient,2013.0,6994546.0,65.9051,46.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-016,ST179,,GCA_003835365.1,SAMN07424190,USA,cystic fibrosis patient,,6890506.0,66.10763,56.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-017,ST179,,GCA_003838445.1,SAMN07424016,USA,sputum of cystic fibrosis patient,,6832062.0,66.12411,47.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-018,ST179,,GCA_003976365.1,SAMN10478456,Australia,,2008.0,6977036.0,66.02571,49.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-019,ST179,,GCA_003976375.1,SAMN10478455,Australia,sputum,2008.0,7036422.0,66.00546,52.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-020,ST179,,GCA_004369995.1,SAMN10478406,Canada,Sputum,2016.0,6995916.0,65.96008,38.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-021,ST179,,GCA_004370295.1,SAMN10478385,Canada,Sputum,2014.0,6836271.0,66.091835,25.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-022,ST179,,GCA_004370665.1,SAMN10478350,Canada,Throat,2015.0,6911040.0,66.08426,56.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-023,ST179,,GCA_004370715.1,SAMN10478349,Canada,Throat,2015.0,6919408.0,66.07694,78.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-024,ST179,,GCA_004371305.1,SAMN10478348,Canada,Throat,2015.0,6927033.0,66.074745,85.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-025,ST179,,GCA_004371735.1,SAMN10478311,Canada,Sputum,2014.0,6793482.0,66.18978,44.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-026,ST179,,GCA_004372995.1,SAMN10478252,Canada,Sputum,2009.0,6781582.0,66.17963,37.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-027,ST179,,GCA_004373015.1,SAMN10478251,Canada,Sputum,2009.0,6663122.0,66.19538,45.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-028,ST179,,GCA_004373645.1,SAMN10478250,Canada,Sputum,2009.0,6679635.0,66.18745,76.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-029,ST179,,GCA_004374615.1,SAMN10478179,Canada,Sputum,2011.0,6954916.0,65.93277,62.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-030,ST179,,GCA_004378695.1,SAMN10478351,Canada,Sputum,2014.0,7077392.0,65.9101,29.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-031,ST179,,GCA_000791605.1,SAMN03105651,China,itra-abdominal tract infection,2009.0,6809063.0,66.15,115.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+V1-032,ST179,,GCA_000791405.1,SAMN03105643,USA,urinary tract infection,2009.0,6866953.0,66.05,73.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)
+PA-v2-0003,ST1816,,,,China,sputum,2024.0,6325528.0,66.14,69.0,I_ST1816,ST1816 co-isolate (rare ST — global n=7); sputum/China
+PA-v2-0004,ST1816,,,,China,sputum,2024.0,6325450.0,66.14,73.0,I_ST1816,ST1816 co-isolate (rare ST — global n=7); sputum/China
+PA-v2-0005,ST1816,,,,Peru,,2019.0,6467416.0,66.31,109.0,I_ST1816,ST1816 co-isolate (rare ST — global n=7); nan/Peru
+PA-v2-0006,ST1816,,,,Brazil,body fluid [ENVO:02000044],2019.0,6809043.0,66.04,32.0,I_ST1816,ST1816 co-isolate (rare ST — global n=7); body fluid [ENVO:02000044]/Brazil
+PA-v2-0007,ST1816,,,,Brazil,Human,2019.0,6896881.0,65.9,99.0,I_ST1816,ST1816 co-isolate (rare ST — global n=7); Human/Brazil
+REF-PA14,ST253,,GCF_000014625.1,,USA,clinical (burn wound),1995.0,6537648.0,66.29,1.0,V_Reference,Canonical P. aeruginosa reference lineage / outgroup context
+REF-DK2,ST386,,GCF_000271365.1,,Denmark,"clinical (CF, Danish epidemic clone)",1973.0,6402658.0,66.27,1.0,V_Reference,Canonical P. aeruginosa reference lineage / outgroup context
+V1-033,ST549,,GCF_000006765.1,,Australia,wound,1955.0,6264404.0,66.6,1.0,v1_reference,v1 panel reference (ST179-matched or PAO1 outgroup)

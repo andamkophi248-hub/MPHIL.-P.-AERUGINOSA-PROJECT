@@ -1,0 +1,251 @@
+gene_cluster,defining_lineage,n_in_lineage,lineage_size,n_in_other_lineage,other_lineage_size,n_global_panel,annotation
+group_980,ST179,36,36,0,6,37,1H-pyrrole-2-carbonyl-[peptidyl-carrier protein] chlorinase
+group_2528,ST179,36,36,0,6,37,2-succinyl-6-hydroxy-2 4-cyclohexadiene-1-carboxylate synthase
+group_6462,ST179,36,36,0,6,36,3-oxoacyl-ACP reductase
+group_3082,ST179,36,36,0,6,37,3-oxoacyl-[acyl-carrier protein] reductase
+group_815,ST179,36,36,0,6,36,A-type flagellar hook-associated protein 2
+group_2264,ST179,36,36,0,6,37,ABC transmembrane type-1 domain-containing protein
+group_475,ST179,36,36,0,6,37,ABC transporter domain-containing protein
+group_3700,ST179,36,36,0,6,36,Acetyltransferase
+ssuB,ST179,36,36,0,6,37,Aliphatic sulfonates import ATP-binding protein SsuB
+group_476,ST179,36,36,0,6,36,Alpha/beta hydrolase
+group_6714,ST179,36,36,0,6,37,Amidase;Acylamidase
+group_1761,ST179,36,36,0,6,36,Apea-like HEPN domain-containing protein
+group_3430,ST179,36,36,0,6,36,Bacteriophage CI repressor N-terminal domain-containing protein
+group_5550,ST179,36,36,0,6,36,Carrier domain-containing protein
+cusC,ST179,36,36,0,6,37,Cation efflux system protein CusC
+group_3198,ST179,36,36,0,6,38,Chloramphenicol acetyltransferase
+group_400,ST179,36,36,0,6,36,Chromosome segregation protein SMC
+group_7,ST179,36,36,0,6,36,DEAD/DEAH box helicase
+group_4578,ST179,36,36,0,6,36,DUF2007 domain-containing protein
+group_2352,ST179,35,36,0,6,37,EamA family transporter
+group_1484,ST179,35,36,0,6,36,EpsF_1 protein
+group_1621,ST179,36,36,0,6,36,Fido domain-containing protein
+flaG,ST179,36,36,0,6,36,FlaG
+group_1089,ST179,36,36,0,6,36,Flagellar hook-associated protein FlgL
+fliT,ST179,36,36,0,6,36,Flagellar protein FliT
+group_4738,ST179,36,36,0,6,36,Flagellar secretion chaperone FliS
+group_4650,ST179,36,36,0,6,36,Flagellar secretion chaperone FliSA
+pigA,ST179,36,36,0,6,37,Flavoprotein desaturase PigA
+group_3023,ST179,36,36,0,6,37,Gluconate 5-dehydrogenase
+group_2424,ST179,36,36,0,6,37,Glycine cleavage system transcriptional activator
+group_7588,ST179,35,36,0,6,37,Glycosyltransferase WbpL;hypothetical protein
+group_1530,ST179,35,36,0,6,36,Glycosyltransferase family 1 protein
+group_1047,ST179,35,36,0,6,35,HNH endonuclease
+group_2997,ST179,36,36,0,6,36,HNH endonuclease
+group_6493,ST179,36,36,0,6,38,HTH araC/xylS-type domain-containing protein
+gltR,ST179,36,36,0,6,37,HTH-type transcriptional regulator GltR
+group_574,ST179,36,36,0,6,37,Halogenase
+pltM,ST179,36,36,0,6,37,Halogenase PltM
+group_99,ST179,36,36,0,6,36,Helicase domain protein
+iclR,ST179,36,36,0,6,37,IclR family transcriptional regulator
+group_6487,ST179,36,36,0,6,36,Integrase
+group_2509,ST179,36,36,0,6,36,Integrase core domain-containing protein
+group_3868,ST179,36,36,0,6,39,Isochorismatase-like domain-containing protein
+group_1793,ST179,36,36,0,6,36,Ketoacyl-ACP synthase III
+group_2807,ST179,36,36,0,6,37,L-aspartate dehydrogenase
+group_1562,ST179,36,36,0,6,38,Lipoprotein
+group_2936,ST179,36,36,0,6,38,LuxR family transcriptional regulator
+group_3743,ST179,36,36,0,6,37,LysE family transporter
+group_2070,ST179,36,36,0,6,37,LysR substrate binding domain-containing protein
+group_6956,ST179,36,36,0,6,38,Major facilitator superfamily (MFS) profile domain-containing protein;hypothetical protein
+group_4412,ST179,36,36,0,6,39,MarR-family regulatory protein
+fkbM,ST179,36,36,0,6,36,Methyltransferase FkbM domain-containing protein
+tse6,ST179,36,36,0,6,39,NAD(P)(+) glycohydrolase toxin Tse6
+group_2739,ST179,35,36,0,6,36,NAD-dependent epimerase/dehydratase domain-containing protein
+group_33,ST179,36,36,0,6,36,O-antigen biosynthesis protein
+group_6982,ST179,36,36,0,6,38,Oxidoreductase;hypothetical protein
+group_613,ST179,36,36,0,6,40,Peptide ABC transporter ATP-binding protein
+group_2950,ST179,36,36,0,6,37,Permease of ABC transporter
+group_3124,ST179,35,36,0,6,37,Phage protein Gp37/Gp68
+group_4425,ST179,36,36,0,6,37,Phage tail protein
+group_1869,ST179,36,36,0,6,37,Phenoxybenzoate dioxygenase subunit alpha
+group_1774,ST179,36,36,0,6,37,Phloroglucinol synthase
+group_1284,ST179,36,36,0,6,37,Phosphate-selective porin O and P
+group_6407,ST179,36,36,0,6,37,Phthalate dioxygenase reductase
+pltZ,ST179,36,36,0,6,37,PltZ
+group_838,ST179,35,36,0,6,36,Polysaccharide biosynthesis protein-like protein
+group_716,ST179,36,36,0,6,37,Proline adenyltransferase
+group_1303,ST179,36,36,0,6,36,Prophage P4 integrase
+yfmJ,ST179,36,36,0,6,38,Putative NADP-dependent oxidoreductase YfmJ
+group_2854,ST179,36,36,0,6,37,Putative thioesterase
+group_1817,ST179,36,36,0,6,37,Putrescine-binding periplasmic protein
+group_7573,ST179,36,36,0,6,38,RHS repeat protein;DUF6531 domain-containing protein;hypothetical protein
+group_7731,ST179,36,36,0,6,38,RHS repeat protein;RHS repeat domain-containing protein;Wall-associated protein
+rapA,ST179,36,36,0,6,36,RNA polymerase-associated protein RapA
+group_1903,ST179,36,36,0,6,37,RND efflux pump membrane fusion protein barrel-sandwich domain-containing protein
+group_5588,ST179,36,36,0,6,37,Recombinase-like domain-containing protein
+group_3682,ST179,36,36,0,6,36,Resolvase/invertase-type recombinase catalytic domain-containing protein
+group_6677,ST179,35,36,0,6,35,RiboL-PSP-HEPN domain-containing protein
+group_4464,ST179,36,36,0,6,37,RidA family protein
+group_1531,ST179,36,36,0,6,36,Rieske domain-containing protein
+group_370,ST179,36,36,0,6,37,Right-handed parallel beta-helix repeat-containing protein
+group_6629,ST179,35,36,0,6,37,Saccharopine dehydrogenase-like C-terminal domain-containing protein;Homospermidine synthase
+group_7337,ST179,36,36,0,6,39,Secreted protein
+group_1585,ST179,36,36,0,6,37,Spermidine/putrescine import ATP-binding protein PotA
+group_6572,ST179,36,36,0,6,37,SsuA/THI5-like domain-containing protein
+pltL,ST179,36,36,0,6,37,Structural protein PltL
+group_6598,ST179,36,36,0,6,37,Thiamine pyrophosphate enzyme N-terminal TPP-binding domain-containing protein;hypothetical protein;Acetolactate synthase large subunit
+group_1424,ST179,36,36,0,6,36,Tle cognate immunity protein 4 C-terminal domain-containing protein
+group_6946,ST179,35,36,0,6,37,Tn3 family transposase;hypothetical protein
+group_1563,ST179,36,36,0,6,37,Transport permease protein
+group_4023,ST179,36,36,0,6,38,Transposase IS200-like domain-containing protein
+group_2035,ST179,35,36,0,6,37,Tyr recombinase domain-containing protein
+group_1858,ST179,35,36,0,6,36,UDP-N-acetyl-alpha-D-glucosaminouronate 4-epimerase
+group_1168,ST179,35,36,0,6,36,UDP-glucose/GDP-mannose dehydrogenase family protein putative Capsular polysaccharide biosynthesis protein
+group_1583,ST179,36,36,0,6,38,Vanillate O-demethylase monooxygenase subunit
+group_2080,ST179,36,36,0,6,38,Vanillate O-demethylase oxidoreductase
+group_3943,ST179,36,36,0,6,39,[ribosomal protein uS5]-alanine N-acetyltransferase
+arr,ST179,36,36,0,6,37,aminoglycoside response regulator cyclic di-GMP phosphodiesterase Arr
+group_6917,ST179,36,36,0,6,37,beta-ketoacyl reductase;Erythronolide synthase modules 3 and 4
+group_6860,ST179,36,36,0,6,36,dTDP-4-amino-46-dideoxygalactose transaminase;hypothetical protein;DegT/DnrJ/EryC1/StrS family aminotransferase
+group_1392,ST179,36,36,0,6,36,hypothetical protein
+group_2569,ST179,36,36,0,6,36,hypothetical protein
+group_2690,ST179,36,36,0,6,36,hypothetical protein
+group_2838,ST179,36,36,0,6,37,hypothetical protein
+group_3189,ST179,35,36,0,6,37,hypothetical protein
+group_3605,ST179,35,36,0,6,35,hypothetical protein
+group_3821,ST179,36,36,0,6,36,hypothetical protein
+group_3902,ST179,36,36,0,6,36,hypothetical protein
+group_4034,ST179,36,36,0,6,37,hypothetical protein
+group_5074,ST179,36,36,0,6,37,hypothetical protein
+group_5110,ST179,36,36,0,6,36,hypothetical protein
+group_5379,ST179,36,36,0,6,38,hypothetical protein
+group_5505,ST179,36,36,0,6,36,hypothetical protein
+group_5858,ST179,36,36,0,6,38,hypothetical protein
+group_5875,ST179,35,36,0,6,36,hypothetical protein
+group_5886,ST179,36,36,0,6,36,hypothetical protein
+group_939,ST179,35,36,0,6,35,hypothetical protein
+group_6916,ST179,36,36,0,6,37,hypothetical protein;Acyltransferase family protein
+group_6930,ST179,36,36,0,6,37,hypothetical protein;Aldehyde dehydrogenase (NAD+)/betaine-aldehyde dehydrogenase
+group_6508,ST179,36,36,0,6,37,hypothetical protein;Glycosyl hydrolase family 43
+group_6229,ST179,35,36,0,6,36,hypothetical protein;Glycosyltransferase family 4 protein
+group_7303,ST179,36,36,0,6,38,hypothetical protein;HNH domain-containing protein
+group_6718,ST179,36,36,0,6,39,hypothetical protein;Integral membrane bound transporter domain-containing protein
+group_7187,ST179,35,36,0,6,37,hypothetical protein;KfrA N-terminal DNA-binding domain-containing protein;Tn4652 cointegrate resolution protein T
+group_6857,ST179,36,36,0,6,37,hypothetical protein;Oligosaccharide repeat unit polymerase
+group_6576,ST179,36,36,0,6,37,hypothetical protein;Oligosaccharyl transferase
+group_7569,ST179,36,36,0,6,37,hypothetical protein;Pilin
+group_6387,ST179,36,36,0,6,36,hypothetical protein;Rad50/SbcC-type AAA domain-containing protein
+potC,ST179,36,36,0,6,37,hypothetical protein;Spermidine/putrescine transport system permease protein PotC
+group_6165,ST179,35,36,0,6,35,hypothetical protein;Tetratricopeptide repeat protein
+group_7269,ST179,35,36,0,6,37,hypothetical protein;Three-Cys-motif partner protein TcmP
+group_6242,ST179,36,36,0,6,37,hypothetical protein;Transport permease protein
+group_6613,ST179,36,36,0,6,36,hypothetical protein;Transposase
+group_6315,ST179,36,36,0,6,37,hypothetical protein;VOC family protein
+group_6906,ST179,36,36,0,6,37,hypothetical protein;asparagine synthase (glutamine-hydrolyzing)
+group_6909,ST179,35,36,0,6,36,hypothetical protein;asparagine synthase (glutamine-hydrolyzing)
+group_6227,ST179,36,36,0,6,36,hypothetical protein;site-specific DNA-methyltransferase (adenine-specific)
+group_6267,ST179,36,36,0,6,37,hypothetical protein;type I polyketide synthase;Erythronolide synthase modules 1 and 2
+group_2979,ST179,36,36,0,6,38,protein adenylyltransferase
+group_995,ST1816,6,6,0,36,6,7-cyano-7-deazaguanine synthase
+group_392,ST1816,6,6,0,36,6,AAA family ATPase
+group_163,ST1816,6,6,0,36,6,AAA+ ATPase domain-containing protein
+group_297,ST1816,6,6,0,36,6,ATP-dependent DNA helicase RecQ
+group_151,ST1816,6,6,0,36,6,Adenine deaminase
+group_774,ST1816,6,6,0,36,6,Aldehyde dehydrogenase A
+group_858,ST1816,6,6,0,36,6,Alginate export domain-containing protein
+wzy,ST1816,6,6,0,36,7,B-band O-antigen polymerase
+fliC,ST1816,6,6,0,36,10,B-type flagellin
+group_1523,ST1816,6,6,0,36,7,Beta family protein
+group_519,ST1816,6,6,0,36,6,Cerebroside-sulfatase
+group_3201,ST1816,6,6,0,36,9,Crp/Fnr family transcriptional regulator
+group_3760,ST1816,6,6,0,36,7,Cyclodipeptide synthase
+group_539,ST1816,6,6,0,36,6,DNA 3'-5' helicase
+group_5323,ST1816,6,6,0,36,9,DUF1652 domain-containing protein
+group_5236,ST1816,6,6,0,36,9,DUF2061 domain-containing protein
+group_818,ST1816,6,6,0,36,7,Diguanylate phosphodiesterase
+doxX,ST1816,6,6,0,36,9,DoxX family protein
+group_3609,ST1816,6,6,0,36,9,Ferric oxidoreductase domain-containing protein
+group_4101,ST1816,6,6,0,36,9,Ferritin-like domain-containing protein
+fgtA,ST1816,6,6,0,36,10,Flagellar glycosyl transferase FgtA
+group_1437,ST1816,6,6,0,36,9,Glutathione-dependent formaldehyde dehydrogenase protein
+group_1263,ST1816,6,6,0,36,7,HTH cro/C1-type domain-containing protein
+group_1432,ST1816,6,6,0,36,6,HTH cro/C1-type domain-containing protein
+group_5048,ST1816,6,6,0,36,7,HTH cro/C1-type domain-containing protein
+group_1871,ST1816,6,6,0,36,6,Hydroxyquinol 12-dioxygenase
+group_2442,ST1816,6,6,0,36,6,Hydroxyquinol 12-dioxygenase
+group_4191,ST1816,6,6,0,36,6,Hydroxyquinol 12-dioxygenase
+group_490,ST1816,6,6,0,36,7,KAP NTPase domain-containing protein
+group_127,ST1816,6,6,0,36,6,KAP family P-loop domain protein
+wbpG,ST1816,6,6,0,36,7,LPS biosynthesis protein WbpG
+group_4951,ST1816,6,6,0,36,9,Lipoprotein
+group_1721,ST1816,6,6,0,36,6,Maleylacetate reductase 2
+group_3021,ST1816,6,6,0,36,10,Methyltransferase domain-containing protein
+group_3469,ST1816,6,6,0,36,10,MobA-like NTP transferase domain-containing protein
+wbpK,ST1816,6,6,0,36,7,NAD-dependent epimerase/dehydratase
+wzz,ST1816,6,6,0,36,7,O-antigen chain length regulator
+wzx,ST1816,6,6,0,36,7,O-antigen flipase Wzx
+group_3618,ST1816,6,6,0,36,6,PIN domain-containing protein
+group_6825,ST1816,6,6,0,36,7,PepSY domain-containing protein
+group_2276,ST1816,6,6,0,36,8,Peptidase C80 domain-containing protein
+group_7284,ST1816,6,6,0,36,6,Phage tail protein
+pnpR,ST1816,6,6,0,36,6,Protein PnpR
+group_1472,ST1816,6,6,0,36,6,Putative type I site-specific deoxyribonuclease specificity subunit
+group_6196,ST1816,6,6,0,36,9,R body protein RebB-like protein;hypothetical protein
+group_3790,ST1816,6,6,0,36,9,RNA polymerase sigma factor 70 region 4 type 2 domain-containing protein
+group_5053,ST1816,6,6,0,36,9,RebB like protein
+rebB,ST1816,6,6,0,36,9,RebB like protein
+group_5452,ST1816,6,6,0,36,9,RebB protein
+group_6827,ST1816,6,6,0,36,9,Rhs element Vgr protein;hypothetical protein
+group_4945,ST1816,6,6,0,36,6,Rieske domain-containing protein
+group_4225,ST1816,6,6,0,36,10,S-adenosylmethionine decarboxylase proenzyme
+group_6590,ST1816,6,6,0,36,10,Secreted protein
+tas1,ST1816,6,6,0,36,7,T6SS effector (p)ppApp synthetase Tas1
+tis1,ST1816,6,6,0,36,7,T6SS immunity factor Tis1
+group_7574,ST1816,6,6,0,36,9,TM2 domain-containing protein
+group_231,ST1816,6,6,0,36,6,Tetratricopeptide repeat protein
+group_78,ST1816,6,6,0,36,6,Type I restriction enzyme endonuclease subunit
+higB,ST1816,6,6,0,36,7,Type II toxin-antitoxin system HigB family toxin
+wbpE,ST1816,6,6,0,36,7,UDP-2-acetamido-2-deoxy-3-oxo-D-glucuronate aminotransferase
+wbpD,ST1816,6,6,0,36,7,UDP-2-acetamido-3-amino-23-dideoxy-D-glucuronate N-acetyltransferase
+wbpI,ST1816,6,6,0,36,7,UDP-23-diacetamido-23-dideoxy-D-glucuronate 2-epimeras
+wbpB,ST1816,6,6,0,36,7,UDP-N-acetyl-2-amino-2-deoxy-D-glucuronate oxidase
+wbpA,ST1816,6,6,0,36,7,UDP-N-acetyl-D-glucosamine 6-dehydrogenase
+group_2679,ST1816,6,6,0,36,9,UPF0276 protein CJF42_17080
+group_5109,ST1816,6,6,0,36,6,YCII-related domain-containing protein
+group_403,ST1816,6,6,0,36,7,acetyltransferase
+fliD,ST1816,6,6,0,36,10,flagellar capping protein FliD
+flgL,ST1816,6,6,0,36,10,flagellar hook-associated protein 3 FlgL
+fleI,ST1816,6,6,0,36,10,flagellar protein FlaG
+fliS,ST1816,6,6,0,36,10,flagellar protein FliS
+wbpJ,ST1816,6,6,0,36,7,glycosyl transferase WbpJ
+wbpH,ST1816,6,6,0,36,7,glycosyltransferase WbpH
+wbpL,ST1816,6,6,0,36,7,glycosyltransferase WbpL
+group_1075,ST1816,6,6,0,36,9,histidine kinase
+group_276,ST1816,6,6,0,36,9,hypothetical protein
+group_3047,ST1816,6,6,0,36,9,hypothetical protein
+group_3373,ST1816,6,6,0,36,6,hypothetical protein
+group_3459,ST1816,6,6,0,36,6,hypothetical protein
+group_3947,ST1816,6,6,0,36,6,hypothetical protein
+group_3968,ST1816,6,6,0,36,9,hypothetical protein
+group_4826,ST1816,6,6,0,36,9,hypothetical protein
+group_4926,ST1816,6,6,0,36,9,hypothetical protein
+group_5095,ST1816,6,6,0,36,6,hypothetical protein
+group_5373,ST1816,6,6,0,36,9,hypothetical protein
+group_5470,ST1816,6,6,0,36,9,hypothetical protein
+group_5703,ST1816,6,6,0,36,9,hypothetical protein
+group_5782,ST1816,6,6,0,36,9,hypothetical protein
+group_5784,ST1816,6,6,0,36,7,hypothetical protein
+group_5826,ST1816,6,6,0,36,7,hypothetical protein
+group_6201,ST1816,6,6,0,36,6,hypothetical protein
+group_6233,ST1816,6,6,0,36,7,hypothetical protein
+group_6399,ST1816,6,6,0,36,9,hypothetical protein
+group_6826,ST1816,6,6,0,36,9,hypothetical protein
+group_6872,ST1816,6,6,0,36,7,hypothetical protein
+group_7008,ST1816,6,6,0,36,10,hypothetical protein
+group_7021,ST1816,6,6,0,36,10,hypothetical protein
+group_7427,ST1816,6,6,0,36,9,hypothetical protein
+group_7863,ST1816,6,6,0,36,10,hypothetical protein
+group_7677,ST1816,6,6,0,36,9,hypothetical protein;Methylphosphotriester-DNA--protein-cysteine S-methyltransferase
+group_6746,ST1816,6,6,0,36,9,hypothetical protein;Mn-containing catalase
+group_7413,ST1816,6,6,0,36,9,hypothetical protein;Short-chain dehydrogenase
+group_6447,ST1816,6,6,0,36,9,hypothetical protein;VRR-NUC domain-containing protein
+group_3061,ST1816,6,6,0,36,7,imidazole glycerol phosphate synthase subunit HisF
+group_3752,ST1816,6,6,0,36,10,phosphoserine phosphatase
+fleP,ST1816,6,6,0,36,10,pili length/flagellar attachment protein FleP
+group_679,ST1816,6,6,0,36,6,site-specific DNA-methyltransferase (adenine-specific)
+group_708,ST1816,6,6,0,36,6,site-specific DNA-methyltransferase (adenine-specific)
+rtcB,ST1816,6,6,0,36,8,tRNA-splicing ligase RtcB
+group_7725,ST1816,6,6,0,36,8,tetratricopeptide repeat protein
+bfmR,ST1816,6,6,0,36,9,two-component system response regulator BfmR

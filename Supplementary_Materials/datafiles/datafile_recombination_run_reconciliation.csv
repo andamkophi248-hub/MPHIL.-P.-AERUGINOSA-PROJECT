@@ -1,0 +1,4 @@
+run,n_taxa,core_alignment_bp,unfiltered_polymorphic_sites,retained_polymorphic_sites,masked_polymorphic_sites,pct_polymorphic_sites_masked,recombinant_bases,pct_core_bases_recombinant,n_blocks,mean_block_bp,median_block_bp,r_m_overall,note
+broad,46,4389220,65879,62105,3774,5.73,1033437,23.54,382,2705.3,447,16.28,"pct_core_bases_recombinant and pct_polymorphic_sites_masked are different quantities (bases vs sites); thesis Table 4.5/4.6 conflated them and mixed alignment versions (66,504 from analysis1 alignment vs 65,879 in the Gubbins input broad_46_clean.aln)."
+ST179,36,4389220,4138,3661,477,11.53,69449,1.58,20,3472.4,47,14.0,"Unfiltered starting figure (4,138) was unstated in thesis Table 4.5; now supplied."
+ST1816,6,4389220,3952,710,3242,82.03,669717,15.26,152,4406.0,3370,6.0,"n=6 run under-powered: 82% of polymorphic sites masked, 98.7% of blocks on two deep internal branches; report raw numbers only, exclude from biological conclusions."

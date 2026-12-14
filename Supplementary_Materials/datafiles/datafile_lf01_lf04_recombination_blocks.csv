@@ -1,0 +1,11 @@
+run,block_start,block_end,block_bp,block_snps,taxa,note
+broad,1439700,1442489,2790,22,LF04,
+broad,4065964,4066010,47,3,LF04,
+broad,4219678,4219703,26,4,LF04,
+broad,3888207,3888228,22,9,LF04,
+broad,TOTAL,,2885,38,4 LF04-specific blocks,Identical 4 blocks in both runs; masking reduces LF01-LF04 from 52 to 14 SNPs
+ST179,1439700,1442489,2790,22,LF04,
+ST179,4065964,4066010,47,3,LF04,
+ST179,4219678,4219703,26,4,LF04,
+ST179,3888207,3888228,22,9,LF04,
+ST179,TOTAL,,2885,38,4 LF04-specific blocks,Identical 4 blocks in both runs; masking reduces LF01-LF04 from 52 to 14 SNPs

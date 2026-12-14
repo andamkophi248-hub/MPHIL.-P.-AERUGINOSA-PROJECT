@@ -1,0 +1,5 @@
+isolate,extraction_id,extraction_round,concentration_ng_uL,A260_280,A260_230,outcome
+LF01,N1001,first pass,7.8,1.63,0.24,failed purity/yield - repeated
+LF01,N1001,final (repeat),511.2,2.15,2.10,passed to library prep
+LF02,N1002,single extraction,167.0,2.07,1.84,passed to library prep
+LF04,N1003,single extraction,152.2,1.53,0.73,below purity thresholds - not re-extracted; carried to library prep (Sections 3.7 and 6.2)
