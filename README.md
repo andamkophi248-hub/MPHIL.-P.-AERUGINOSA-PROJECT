@@ -1,41 +1,67 @@
 # Genomic Characterisation of *Pseudomonas aeruginosa* from Lymphatic Filariasis-Associated Wounds in Ghana
 
-This repository is intended to hold the supplementary materials, selected analysis outputs, and reproducibility documentation associated with an MPhil research project on *Pseudomonas aeruginosa* isolates obtained from lymphatic filariasis-associated wounds in Ghana.
+This repository contains supplementary materials, selected analysis outputs, and reproducibility documentation associated with an MPhil research project on *Pseudomonas aeruginosa* isolates obtained from lymphatic filariasis-associated wounds in Ghana.
 
 ## Repository contents
 
-- `Supplementary_Materials/tables/` — supplementary tables exported from the thesis project.
-- `Supplementary_Materials/figures/` — lineage-specific recombination-filtered phylogenies in PNG and SVG formats.
-- `Supplementary_Materials/datafiles/` — supporting gene matrices, ANI values, variant records, and lineage-associated gene-cluster data.
+- `Supplementary_Materials/tables/` — public supplementary tables S1–S3, S5 and S6. Table S4 is intentionally not included in the public repository.
+- `Supplementary_Materials/figures/` — lineage-specific recombination-filtered phylogenies in PNG and SVG formats (Figures S1 and S2).
+- `Supplementary_Materials/datafiles/` — supporting datafiles S1–S9: gene matrices, ANI values, SNPs, recombination records, candidate-indel read-depth verification, and lineage-associated gene clusters.
 - `Analysis_Outputs/` — convenient copies of selected result files grouped by analysis theme. These are copies of the supplementary datafiles, not independently regenerated results.
 - `Workflows/` — workflow documentation and reproducibility notes.
-- `Scripts/` — reserved for the original analysis scripts. No executable scripts were present in the supplied supplementary archive.
+- `Scripts/` — reserved for original analysis scripts. No executable scripts were present in the supplied supplementary archive.
 - `Raw_Data/` — reserved for sequence-read data and other raw inputs. No FASTQ files or raw sequencing reads were present in the supplied archive.
 - `Documentation/` — supplementary numbering notes and release limitations.
 
-## Current release scope
+## Supplementary numbering
 
-The package currently includes the files that were available in the supplied supplementary archive. It does **not** claim to be a complete computational reproduction package.
+The thesis uses independent numbering sequences for supplementary tables, supplementary figures, and supplementary datafiles.
 
-The following items have intentionally not been included in this public-ready package:
+### Supplementary tables
+- **Table S1:** Software, versions and databases.
+- **Table S2:** Public comparator and reference-genome metadata.
+- **Table S3:** Virulence/biofilm sequence-level validation calls.
+- **Table S4:** De-identified isolate-level clinical and laboratory metadata. This table is reproduced in a de-identified form in the thesis appendix only and is not part of this public repository.
+- **Table S5:** DNA extraction and NanoDrop quality-control records. Sample-linked extraction identifiers have been omitted from the public CSV.
+- **Table S6:** KMA/ResFinder read-level template screening records.
+- **Table S7:** Pangenome clustering-threshold sensitivity analysis, presented in the thesis appendix.
 
-1. **Patient/AST metadata table (proposed Supplementary Table S4):** withheld pending confirmation of de-identification, ethics/consent conditions, and permission for public release. Do not upload a patient-level table until this review is complete.
-2. **Broad-panel tree currently named Figure 4.10:** withheld pending reconciliation of the thesis caption and the tree's provenance/filtering status. The source archive described a discrepancy between the caption and the packaged tree.
-3. **Executable scripts, raw FASTQ reads, and assembled genome files:** these were not present in the supplied archive. Add the original files only when available and after checking data-sharing permissions.
+### Supplementary figures
+- **Figure S1:** ST179 recombination-filtered core-genome phylogeny.
+- **Figure S2:** ST1816 recombination-filtered core-genome phylogeny (exploratory).
+
+The broad-panel tree associated with main-text Figure 4.10 remains a provenance issue: the thesis caption and the supplied package documentation do not agree on whether the tree is filtered or unfiltered. It has not been silently relabelled or assigned a supplementary figure number.
+
+### Supplementary datafiles
+- **Datafile S1:** AMR gene/allele detection matrix (46 genomes).
+- **Datafile S2:** Virulence-factor detection matrix (46 genomes).
+- **Datafile S3:** Biofilm-associated gene detection matrix (46 genomes).
+- **Datafile S4:** Pairwise ANI matrix (46 genomes).
+- **Datafile S5:** LF01–LF04 strict SNP list.
+- **Datafile S6:** LF01–LF04 differential recombinant-block details.
+- **Datafile S7:** Read-depth verification of candidate indels.
+- **Datafile S8:** Operational lineage-associated gene clusters.
+- **Datafile S9:** Reconciliation of broad and lineage-restricted recombination runs.
+
+## Patient confidentiality and data release
+
+The source patient/AST metadata table is not included in this public repository. A de-identified summary is provided in the thesis appendix for examination, subject to the parent study's ethics approval, consent conditions, institutional policy, and any applicable data-sharing restrictions. The thesis appendix version omits participant/sample identifiers, exact ages, community names, field identifiers, exact wound laterality, and detailed wound descriptors. Because small clinical datasets may remain indirectly identifiable, its presence in a thesis does not itself establish permission for unrestricted public release.
+
+The original archive ZIP was removed from the public repository because it contained the source patient-level metadata table. Do not re-upload that archive or the unredacted Table S4 CSV.
 
 ## Important interpretation notes
 
 - Binary gene-matrix values represent threshold-dependent detections. They should not be interpreted as gene expression, demonstrated gene function, or clinical antimicrobial susceptibility.
 - The indel read-depth verification file records candidate indels that were rejected; it does not establish confirmed deletions.
 - Recombination outputs may contain repeated broad/ST179 runs and `TOTAL` rows. Do not sum these as if they were independent recombination blocks.
-- The ST1816 phylogeny is described in the source index as exploratory.
-- Supplementary table, supplementary figure, and supporting datafile numbering are separate sequences. See `Documentation/supplementary_numbering_and_release_notes.md`.
+- The ST1816 phylogeny is exploratory.
+- Supplementary tables, figures, and datafiles have independent numbering sequences.
 
 ## Reproducibility and data availability
 
 The software/database inventory is provided as Supplementary Table S1. It records tool names, versions, database versions/dates where available, and their stated roles. A software inventory is not a substitute for exact command lines, configuration files, environment specifications, or analysis scripts.
 
-Raw reads and assembled genomes should be deposited in an appropriate public nucleotide archive (for example, NCBI SRA/GenBank) where permitted. Add accession numbers and links here once the deposits have been completed. Do not place large raw sequencing files directly in this GitHub repository unless there is a specific reason and the repository/storage limits have been checked.
+Raw reads and assembled genomes should be deposited in an appropriate public nucleotide archive (for example, NCBI SRA/GenBank) where permitted. Add accession numbers and links here once deposits have been completed. Do not place large raw sequencing files directly in this GitHub repository unless there is a specific reason and repository/storage limits have been checked.
 
 ## Citation
 
@@ -43,4 +69,4 @@ Please cite the associated thesis and any future publication using their final a
 
 ## Status
 
-This is an organised repository starter package based on the supplied supplementary archive. It is not a claim that all underlying data, scripts, clinical metadata, or raw sequencing inputs have been deposited.
+This is an organised supplementary repository based on the files supplied for thesis preparation. It is not a complete computational reproduction package: executable scripts, raw sequencing reads, assembled genome files, exact command lines, and unrestricted patient-level metadata have not been deposited.
